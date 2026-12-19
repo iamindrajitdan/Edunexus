@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" fill="none">
+  <g stroke="#30343D" stroke-width="1" opacity="0.65">
+    <path d="M0 70 H640 M0 140 H640 M0 210 H640 M0 280 H640 M0 350 H640"/>
+    <path d="M80 0 V420 M160 0 V420 M240 0 V420 M320 0 V420 M400 0 V420 M480 0 V420 M560 0 V420"/>
+  </g>
+  <g stroke="#C6CBD2" stroke-width="1" opacity="0.28">
+    <line x1="92" y1="96" x2="228" y2="152"/>
+    <line x1="228" y1="152" x2="368" y2="112"/>
+    <line x1="228" y1="152" x2="294" y2="264"/>
+    <line x1="368" y1="112" x2="512" y2="198"/>
+    <line x1="294" y1="264" x2="512" y2="198"/>
+    <line x1="294" y1="264" x2="146" y2="318"/>
+    <line x1="92" y1="96" x2="146" y2="318"/>
+    <line x1="368" y1="112" x2="460" y2="332"/>
+    <line x1="512" y1="198" x2="460" y2="332"/>
+  </g>
+  <g stroke="#F20D3A" stroke-width="1.25" opacity="0.55">
+    <line x1="228" y1="152" x2="368" y2="112"/>
+    <line x1="228" y1="152" x2="294" y2="264"/>
+  </g>
+  <rect x="88" y="92" width="8" height="8" fill="#C6CBD2" opacity="0.7"/>
+  <rect x="223" y="147" width="10" height="10" fill="#F20D3A"/>
+  <rect x="364" y="108" width="8" height="8" fill="#E3E6EB" opacity="0.8"/>
+  <rect x="290" y="260" width="8" height="8" fill="#C6CBD2" opacity="0.75"/>
+  <rect x="508" y="194" width="8" height="8" fill="#C6CBD2" opacity="0.55"/>
+  <rect x="142" y="314" width="7" height="7" fill="#777F8C" opacity="0.65"/>
+  <rect x="456" y="328" width="7" height="7" fill="#777F8C" opacity="0.65"/>
+</svg>

@@ -3,25 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Terms and Conditions | Edunexus</title>
+  <title>Terms and Conditions | EduNexus</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script src="/assets/theme-init.js"></script>
+  <link rel="stylesheet" href="/assets/tokens.css">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
   <main class="legal-page">
     <header class="topbar">
       <div>
-        <p class="eyebrow">LEGAL &amp; RESEARCH GOVERNANCE</p>
+        <p class="eyebrow">EDUNEXUS / LEGAL &amp; RESEARCH GOVERNANCE</p>
         <h1>Terms and Conditions</h1>
       </div>
-      <a class="btn-link" href="/">Return to Workspace</a>
+      <div class="topbar-controls">
+        <button type="button" class="theme-switch" data-theme-switch data-mode="dark" role="switch" aria-checked="false" aria-label="Toggle dark and light theme">
+          <span class="theme-thumb" aria-hidden="true"></span>
+          <span class="theme-switch-icons" aria-hidden="true">
+            <svg class="icon-moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12.5 10.2A5.2 5.2 0 0 1 5.8 3.5a5.2 5.2 0 1 0 6.7 6.7Z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="3"/><line x1="8" y1="1.5" x2="8" y2="3"/><line x1="8" y1="13" x2="8" y2="14.5"/><line x1="1.5" y1="8" x2="3" y2="8"/><line x1="13" y1="8" x2="14.5" y2="8"/></svg>
+          </span>
+        </button>
+        <a class="btn-link ghost small" href="/">Return to Workspace</a>
+      </div>
     </header>
 
     <article class="panel legal-body">
-      <p class="muted">Effective date: December 13, 2026</p>
+      <p class="muted">Effective date: December 20, 2026 | Prototype terms (confirm governing jurisdiction and institutional entity prior to public launch)</p>
 
       <h2>1. Permitted Academic Use</h2>
-      <p>Edunexus is provided strictly for educational demonstration, graph machine learning evaluation, and controlled research. Access is restricted to authorized teachers and invited students within an institutional cohort.</p>
+      <p>EduNexus is provided strictly for educational demonstration, graph machine learning evaluation, and controlled research. Access is restricted to authorized teachers and invited students within an institutional cohort.</p>
 
       <h2>2. Prohibited Uses</h2>
       <ul>
@@ -37,11 +48,11 @@
       <p>Operators deploying this prototype beyond localhost must configure HTTPS with a custom domain, rotate <code>JWT_SECRET</code> and <code>TEACHER_SETUP_KEY</code>, restrict <code>CORS_ORIGINS</code>, and add institutional identity verification before onboarding live student cohorts.</p>
 
       <h2>5. Limitation of Warranty</h2>
-      <p>This prototype is provided on an "as is" basis without warranties of fitness for a particular production purpose. Validation metrics reported in the benchmark suite apply only to the documented 480/120 reference split.</p>
+      <p>This prototype is provided on an "as is" basis without warranties of fitness for a particular production purpose. Validation metrics reported in the benchmark suite apply only to the documented reference and disjoint inductive validation splits.</p>
     </article>
 
     <footer>
-      <span>Edunexus Research Portal</span>
+      <span>EduNexus Research Portal</span>
       <span class="footer-links">
         <a href="/">Workspace</a>
         <a href="/privacy">Privacy Policy</a>
@@ -49,5 +60,6 @@
       </span>
     </footer>
   </main>
+  <script src="/assets/theme.js"></script>
 </body>
 </html>

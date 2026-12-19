@@ -23,6 +23,10 @@ Run these steps once from the repository root (`Social-Influence-GNN/`).
 ```powershell
 docker run -d --name social-influence-mongo -p 127.0.0.1:27017:27017 -v social_influence_mongo_data:/data/db mongo:8.0
 ```
+Or If exists:
+```powershell
+docker start social-influence-mongo
+```
 Verify it is running:
 ```powershell
 docker ps --filter "name=social-influence-mongo"

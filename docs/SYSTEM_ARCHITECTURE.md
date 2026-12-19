@@ -1,7 +1,7 @@
 # Edunexus: System Architecture & Data Flow
 
 ## 1. Repository File Inventory
-- `frontend/index.html`, `frontend/assets/app.js`, `frontend/assets/style.css`: Vanilla HTML/CSS/JS workspace (tabs for Sign In, Student Activation at `/join/:token`, Teacher Setup, Community & Invitation management, CSV Roster Import, Interactive Canvas Graph Explorer, Prediction & Explainability analysis, and GNN Benchmarks).
+- `frontend/index.html`, `frontend/privacy.html`, `frontend/terms.html`, `frontend/favicon.svg`, `frontend/assets/tokens.css`, `frontend/assets/style.css`, `frontend/assets/theme-init.js`, `frontend/assets/theme.js`, `frontend/assets/charts.js`, `frontend/assets/motion.js`, `frontend/assets/bg-lattice.svg`, `frontend/assets/app.js`: Vanilla HTML/CSS/JS workspace using the Obsidian Black x Chrome Silver x Laser Crimson design system with dark/light themes, SVG benchmark & masking charts, collapsible sidebar, Interactive Canvas Graph Explorer, Prediction & Explainability analysis, and GNN Benchmarks.
 - `backend/src/server.js`: Express entry point, Helmet CSP, CORS, rate limiting, `/health`, `/join/:token` SPA fallback, and centralized error middleware.
 - `backend/src/middleware/auth.js`: Bearer JWT verification and role guard (`teacher` | `student`).
 - `backend/src/models/index.js`: Mongoose schemas and indexes (`User`, `Community`, `Invite`, `Connection`, `Prediction`, `StudentRecord`).
